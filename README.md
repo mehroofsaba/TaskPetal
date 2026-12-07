@@ -22,14 +22,14 @@ No accounts, backend, or database are required. Your tasks are saved locally in 
 
 ## Features
 
-- **Task management** — Add, edit, complete, and delete tasks.
-- **Custom categories** — Organize tasks using Personal, Study, Projects, Other, or your own categories.
-- **Task filters** — View all tasks, pending tasks, or completed tasks.
-- **Category filtering** — Focus on tasks from a particular category.
-- **Progress tracking** — See task totals, completed tasks, remaining tasks, and your overall progress.
-- **Local persistence** — Tasks and categories are saved in browser `localStorage`.
-- **Light and dark themes** — Switch between the available appearance modes.
-- **Responsive interface** — A carefully styled layout designed for comfortable everyday use.
+- **Task management** - Add, edit, complete, and delete tasks.
+- **Custom categories** - Organize tasks using Personal, Study, Projects, Other, or your own categories.
+- **Task filters** - View all tasks, pending tasks, or completed tasks.
+- **Category filtering** - Focus on tasks from a particular category.
+- **Progress tracking** - See task totals, completed tasks, remaining tasks, and your overall progress.
+- **Local persistence** - Tasks and categories are saved in browser `localStorage`.
+- **Light and dark themes** - Switch between the available appearance modes.
+- **Responsive interface** - A carefully styled layout designed for comfortable everyday use.
 
 ## Preview
 
